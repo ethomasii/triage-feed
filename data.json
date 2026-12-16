@@ -1,0 +1,21 @@
+{
+  "site_type": "dashboard",
+  "generated_at": "2026-12-16T23:36:05.934549+00:00",
+  "dashboard": {
+    "tiles": [
+      "Issues today",
+      "Auto-accepted",
+      "Waiting for review",
+      "Issues triaged",
+      "Newest issues",
+      "By category",
+      "Approval status",
+      "Issues per day by category",
+      "By component area",
+      "Confidence",
+      "By priority"
+    ],
+    "rows": 17,
+    "live": false
+  }
+}
