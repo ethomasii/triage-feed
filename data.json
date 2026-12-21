@@ -1,6 +1,6 @@
 {
   "site_type": "dashboard",
-  "generated_at": "2026-12-21T10:35:51.320472+00:00",
+  "generated_at": "2026-12-21T11:07:10.451113+00:00",
   "dashboard": {
     "tiles": [
       "Issues today",
@@ -15,7 +15,7 @@
       "Confidence",
       "By priority"
     ],
-    "rows": 23,
+    "rows": 24,
     "live": false
   }
 }
